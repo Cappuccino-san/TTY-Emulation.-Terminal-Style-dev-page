@@ -200,7 +200,7 @@ Draft: "We deploy Microsoft Presidio with custom spaCy recognizers to scrub 18 H
 \`\`\`json
 {
   "checkpoint_id": "ckpt_7718b",
-  "approval_token": "appr_tok_9a38f71c4d8e",
+  "approval_token": "<APPROVAL_TOKEN>",
   "action": "DROP_LEGACY_PARTITION",
   "expires_in": "3600s",
   "status": "WAITING_FOR_HUMAN"
@@ -210,8 +210,8 @@ Draft: "We deploy Microsoft Presidio with custom spaCy recognizers to scrub 18 H
 ### Step 3: Human Action & Resume
 \`\`\`bash
 $ curl -X POST /v1/workflow/resume \\
-  -H "Authorization: Bearer sec_token" \\
-  -d '{"approval_token": "appr_tok_9a38f71c4d8e", "verdict": "APPROVED", "operator": "njnapoli"}'
+  -H "Authorization: Bearer <OPERATOR_TOKEN>" \\
+  -d '{"approval_token": "<APPROVAL_TOKEN>", "verdict": "APPROVED", "operator": "njnapoli"}'
 \`\`\`
 - Checkpoint \`ckpt_7718b\` reloaded from SQLite WAL.
 - State restored seamlessly -> Migration executed -> Final audit log recorded.
