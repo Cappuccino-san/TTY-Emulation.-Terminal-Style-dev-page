@@ -1,0 +1,5 @@
+# Verified false positives: synthetic placeholder tokens in HITL markdown tutorial (commit 35a0578)
+# Current working tree uses explicit <APPROVAL_TOKEN> / <OPERATOR_TOKEN> placeholders.
+35a0578cff231ff5e75e575bbef7ac0659556780:src/commands/agentToolsData.ts:curl-auth-header:212
+35a0578cff231ff5e75e575bbef7ac0659556780:src/commands/agentToolsData.ts:generic-api-key:203
+35a0578cff231ff5e75e575bbef7ac0659556780:src/commands/agentToolsData.ts:generic-api-key:214
